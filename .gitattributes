@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+wallpaper/projection.js linguist-generated=true
+wallpaper/lights.js linguist-generated=true
+wallpaper/meters.js linguist-generated=true
+wallpaper/vehicle.js linguist-generated=true

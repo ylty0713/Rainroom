@@ -1,0 +1,19 @@
+{
+  "name": "rainroom-wallpaper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive rainy city at night for web browsers and Wallpaper Engine",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node tools/verify.cjs",
+    "test:browser": "node tools/smoke.cjs",
+    "export:landscape": "node tools/render.cjs d",
+    "export:portrait": "node tools/render.cjs p",
+    "export:shorts": "node tools/render.cjs d --teaser && node tools/render.cjs p --teaser",
+    "export:audio": "node tools/rain.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  }
+}

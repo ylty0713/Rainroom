@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rainroom</title>
+<script>
+const host={pending:{},engine:typeof window.wallpaperRegisterAudioListener==='function',paused:false,fps:60};
+window.wallpaperPropertyListener={
+ applyUserProperties(p){host.engine=true;Object.assign(host.pending,p);host.receive?.(p)},
+ applyGeneralProperties(p){host.engine=true;if(p.fps>0)host.fps=Math.min(120,Number(p.fps));host.receive?.({})},
+ setPaused(value){host.paused=value;host.pause?.()}
+};
+</script>
+<link rel="stylesheet" href="wall.css">
+</head>
+<body>
+<main id="scene" aria-label="Rainy night">
+ <canvas id="clouds"></canvas>
+ <div class="plane" id="city"><img alt=""></div>
+ <canvas id="transit"></canvas>
+ <canvas id="rain"></canvas>
+ <div class="plane" id="sill"><img alt=""></div>
+ <div class="plane" id="fabric"><img id="curtainL" alt=""><img id="curtainR" alt=""></div>
+ <div class="plane" id="table"><img alt=""></div>
+ <canvas id="lcd"></canvas>
+ <div class="plane" id="bed"><img alt=""></div>
+ <div class="plane" id="drape"><img alt=""></div>
+</main>
+<aside id="panel" hidden>
+ <header>
+  <label for="language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span id="langLabel">Language</span></label>
+  <select id="language"><option value="en" lang="en">English</option><option value="zh" lang="zh-CN">简体中文</option></select>
+  <button id="exit" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ </header>
+ <nav id="tabs"></nav><section id="fields"></section>
+ <footer><button id="reset">Reset</button><span id="source"></span></footer>
+</aside>
+<div id="dock" hidden>
+ <button id="keylamp" aria-label="台灯" title="台灯"><svg viewBox="0 0 24 24"><path d="M8 3h8l4 10H4zM12 13v8m-4 0h8M17 13v3"/></svg></button>
+ <button id="keyperson" aria-label="人物" title="人物"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-1a8 6 0 0 1 16 0v1"/></svg></button>
+ <button id="keycurtains" aria-label="开合窗帘" title="开合窗帘"><svg viewBox="0 0 24 24"><path d="M2 3h20m-18 0v18h6l-2-8 2-10m10 0v18h-6l2-8-2-10M4 13h4m8 0h4"/></svg></button>
+ <i></i>
+ <button id="open" title="Settings" aria-controls="panel"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.2"/><circle cx="15" cy="17" r="2.2"/></svg><span>Settings</span></button>
+ <button id="hide" title="隐藏控制栏 · H" aria-label="隐藏控制栏"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+</div>
+<div id="toast" role="status"></div>
+<script src="options.js"></script><script src="projection.js"></script><script src="lights.js"></script><script src="vehicle.js"></script><script src="schedule.js"></script><script src="meters.js"></script><script src="billboards.js"></script><script src="night.js"></script><script src="runtime.js"></script>
+</body></html>

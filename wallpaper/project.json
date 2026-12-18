@@ -1,0 +1,413 @@
+{
+  "title": "赛博朋克城市雨夜  |  Rainroom",
+  "description": "雨夜的高层房间，窗外有双向磁浮列车、车流和轮换的城市大屏。移动鼠标可以改变窗内外的视差。\n\n在壁纸属性里开启「显示屏幕控制栏」，点击桌面右下角的 Settings。第一项 Language 可切换为简体中文。「窗边人物」有晚读（默认）和居家版 D.Va 两种选择，也可以隐藏人物。支持调整台灯、窗帘、雨量、闪电及更换大屏图片。环境音默认关闭，雨声和雷声可分别调节。\n\nTurn on “Show desktop controls” in Wallpaper Engine, then open Settings. Choose English or Simplified Chinese in the first row. Switch between Night Reader and D.Va, or hide the character. You can adjust the lamp, curtains, weather and parallax, and replace the billboard images. Rain and thunder are muted by default.\n\n场景使用 Blender 建模，网页实时合成。人物插画、日记页和部分海报使用了 AI 生成素材。D.Va 为《守望先锋》同人形象，城市中的品牌画面仅用于虚构场景。",
+  "file": "index.html",
+  "type": "web",
+  "preview": "preview.jpg",
+  "general": {
+    "properties": {
+      "language": {
+        "type": "combo",
+        "value": "en",
+        "text": "user_r47_language",
+        "order": 0,
+        "index": 0,
+        "options": [
+          {
+            "label": "user_r47_language_0",
+            "value": "en"
+          },
+          {
+            "label": "user_r47_language_1",
+            "value": "zh"
+          }
+        ]
+      },
+      "dock": {
+        "order": 1,
+        "index": 1,
+        "text": "user_r47_dock",
+        "type": "bool",
+        "value": false
+      },
+      "lamp": {
+        "order": 2,
+        "index": 2,
+        "text": "user_r47_lamp",
+        "type": "bool",
+        "value": true
+      },
+      "person": {
+        "order": 3,
+        "index": 3,
+        "text": "user_r47_person",
+        "type": "bool",
+        "value": true
+      },
+      "actor": {
+        "order": 4,
+        "index": 4,
+        "text": "user_r47_actor",
+        "type": "combo",
+        "value": "reader",
+        "options": [
+          {
+            "label": "user_r47_actor_0",
+            "value": "reader"
+          },
+          {
+            "label": "user_r47_actor_1",
+            "value": "dva"
+          }
+        ]
+      },
+      "left": {
+        "order": 5,
+        "index": 5,
+        "text": "user_r47_left",
+        "type": "slider",
+        "value": 17,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "right": {
+        "order": 6,
+        "index": 6,
+        "text": "user_r47_right",
+        "type": "slider",
+        "value": 14,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "depth": {
+        "order": 7,
+        "index": 7,
+        "text": "user_r47_depth",
+        "type": "slider",
+        "value": 67,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "light": {
+        "order": 8,
+        "index": 8,
+        "text": "user_r47_light",
+        "type": "slider",
+        "value": 100,
+        "min": 60,
+        "max": 125,
+        "precision": 1,
+        "editable": true
+      },
+      "motion": {
+        "order": 9,
+        "index": 9,
+        "text": "user_r47_motion",
+        "type": "bool",
+        "value": true
+      },
+      "intensity": {
+        "order": 10,
+        "index": 10,
+        "text": "user_r47_intensity",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "beads": {
+        "order": 11,
+        "index": 11,
+        "text": "user_r47_beads",
+        "type": "bool",
+        "value": true
+      },
+      "wind": {
+        "order": 12,
+        "index": 12,
+        "text": "user_r47_wind",
+        "type": "slider",
+        "value": 43,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "flash": {
+        "order": 13,
+        "index": 13,
+        "text": "user_r47_flash",
+        "type": "bool",
+        "value": false
+      },
+      "sound": {
+        "order": 14,
+        "index": 14,
+        "text": "user_r47_sound",
+        "type": "bool",
+        "value": false
+      },
+      "volume": {
+        "order": 15,
+        "index": 15,
+        "text": "user_r47_volume",
+        "type": "slider",
+        "value": 36,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "thunder": {
+        "order": 16,
+        "index": 16,
+        "text": "user_r47_thunder",
+        "type": "slider",
+        "value": 22,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "trains": {
+        "order": 17,
+        "index": 17,
+        "text": "user_r47_trains",
+        "type": "bool",
+        "value": true
+      },
+      "beacons": {
+        "order": 18,
+        "index": 18,
+        "text": "user_r47_beacons",
+        "type": "bool",
+        "value": true
+      },
+      "windows": {
+        "order": 19,
+        "index": 19,
+        "text": "user_r47_windows",
+        "type": "slider",
+        "value": 52,
+        "min": 0,
+        "max": 100,
+        "precision": 1,
+        "editable": true
+      },
+      "displays": {
+        "order": 20,
+        "index": 20,
+        "text": "user_r47_displays",
+        "type": "bool",
+        "value": true
+      },
+      "dwell": {
+        "order": 21,
+        "index": 21,
+        "text": "user_r47_dwell",
+        "type": "slider",
+        "value": 8,
+        "min": 5,
+        "max": 30,
+        "precision": 1,
+        "editable": true
+      },
+      "pinned": {
+        "order": 22,
+        "index": 22,
+        "text": "user_r47_pinned",
+        "type": "combo",
+        "value": "cycle",
+        "options": [
+          {
+            "label": "user_r47_pinned_0",
+            "value": "cycle"
+          },
+          {
+            "label": "user_r47_pinned_1",
+            "value": "0"
+          },
+          {
+            "label": "user_r47_pinned_2",
+            "value": "1"
+          },
+          {
+            "label": "user_r47_pinned_3",
+            "value": "2"
+          },
+          {
+            "label": "user_r47_pinned_4",
+            "value": "3"
+          },
+          {
+            "label": "user_r47_pinned_5",
+            "value": "4"
+          }
+        ]
+      },
+      "screen": {
+        "order": 23,
+        "index": 23,
+        "text": "user_r47_screen",
+        "type": "slider",
+        "value": 100,
+        "min": 40,
+        "max": 120,
+        "precision": 1,
+        "editable": true
+      },
+      "poster0": {
+        "order": 24,
+        "index": 24,
+        "text": "user_r47_poster0",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      },
+      "poster1": {
+        "order": 25,
+        "index": 25,
+        "text": "user_r47_poster1",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      },
+      "poster2": {
+        "order": 26,
+        "index": 26,
+        "text": "user_r47_poster2",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      },
+      "poster3": {
+        "order": 27,
+        "index": 27,
+        "text": "user_r47_poster3",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      },
+      "poster4": {
+        "order": 28,
+        "index": 28,
+        "text": "user_r47_poster4",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      },
+      "centerad": {
+        "order": 29,
+        "index": 29,
+        "text": "user_r47_centerad",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      },
+      "rightad": {
+        "order": 30,
+        "index": 30,
+        "text": "user_r47_rightad",
+        "type": "file",
+        "value": "",
+        "filter": "*.jpg|*.jpeg|*.png|*.webp|*.bmp"
+      }
+    },
+    "localization": {
+      "en-us": {
+        "user_r47_language": "Control panel language",
+        "user_r47_language_0": "English",
+        "user_r47_language_1": "简体中文",
+        "user_r47_dock": "Show desktop controls",
+        "user_r47_lamp": "Bedside lamp",
+        "user_r47_person": "Show character",
+        "user_r47_actor": "Character",
+        "user_r47_actor_0": "Night Reader",
+        "user_r47_actor_1": "D.Va",
+        "user_r47_left": "Left curtain",
+        "user_r47_right": "Right curtain",
+        "user_r47_depth": "Mouse parallax",
+        "user_r47_light": "Room brightness",
+        "user_r47_motion": "Rain",
+        "user_r47_intensity": "Rain intensity",
+        "user_r47_beads": "Window droplets",
+        "user_r47_wind": "Cloud speed",
+        "user_r47_flash": "Lightning",
+        "user_r47_sound": "Ambient sound",
+        "user_r47_volume": "Rain volume",
+        "user_r47_thunder": "Thunder volume",
+        "user_r47_trains": "Two-way trains",
+        "user_r47_beacons": "Rooftop lights",
+        "user_r47_windows": "Building lights",
+        "user_r47_displays": "Animate screens",
+        "user_r47_dwell": "Poster duration (seconds)",
+        "user_r47_pinned": "Left screen",
+        "user_r47_pinned_0": "Rotate",
+        "user_r47_pinned_1": "01  Soda",
+        "user_r47_pinned_2": "02  Jellyfish",
+        "user_r47_pinned_3": "03  Citrus",
+        "user_r47_pinned_4": "04  Black cat",
+        "user_r47_pinned_5": "05  Peaks",
+        "user_r47_screen": "Screen brightness",
+        "user_r47_poster0": "Poster 01",
+        "user_r47_poster1": "Poster 02",
+        "user_r47_poster2": "Poster 03",
+        "user_r47_poster3": "Poster 04",
+        "user_r47_poster4": "Poster 05",
+        "user_r47_centerad": "Curved screen",
+        "user_r47_rightad": "Right screen"
+      },
+      "zh-chs": {
+        "user_r47_language": "控制栏语言",
+        "user_r47_language_0": "English",
+        "user_r47_language_1": "简体中文",
+        "user_r47_dock": "显示屏幕控制栏",
+        "user_r47_lamp": "床头灯",
+        "user_r47_person": "显示人物",
+        "user_r47_actor": "窗边人物",
+        "user_r47_actor_0": "晚读",
+        "user_r47_actor_1": "D.Va",
+        "user_r47_left": "左帘合拢",
+        "user_r47_right": "右帘合拢",
+        "user_r47_depth": "鼠标视差",
+        "user_r47_light": "房间曝光",
+        "user_r47_motion": "窗外降雨",
+        "user_r47_intensity": "雨量",
+        "user_r47_beads": "玻璃水珠",
+        "user_r47_wind": "云层流速",
+        "user_r47_flash": "远处闪电",
+        "user_r47_sound": "环境音",
+        "user_r47_volume": "雨声音量",
+        "user_r47_thunder": "雷声音量",
+        "user_r47_trains": "双向列车",
+        "user_r47_beacons": "屋顶红灯",
+        "user_r47_windows": "楼宇亮度",
+        "user_r47_displays": "大屏动画",
+        "user_r47_dwell": "每幅海报时长（秒）",
+        "user_r47_pinned": "左侧广告屏",
+        "user_r47_pinned_0": "自动轮换",
+        "user_r47_pinned_1": "01  苏打",
+        "user_r47_pinned_2": "02  水母",
+        "user_r47_pinned_3": "03  柑橘",
+        "user_r47_pinned_4": "04  黑猫",
+        "user_r47_pinned_5": "05  雪山",
+        "user_r47_screen": "广告亮度",
+        "user_r47_poster0": "替换海报 01",
+        "user_r47_poster1": "替换海报 02",
+        "user_r47_poster2": "替换海报 03",
+        "user_r47_poster3": "替换海报 04",
+        "user_r47_poster4": "替换海报 05",
+        "user_r47_centerad": "替换中间曲面屏",
+        "user_r47_rightad": "替换右侧海报"
+      }
+    }
+  }
+}
